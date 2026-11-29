@@ -460,55 +460,32 @@ compiled = tvm_tirx.compile(complex_product, target="llvm", pipeline="my_ext")
 
 > 欢迎大家使用 TIRx，也期待更多感兴趣的同学一起参与讨论！
 
-参考资料
+::: related-title
+**参考资料**
+:::
+[1] 白板笔: *https://www.zhihu.com/people/bai-ban-bi-68*
 
-[1]
+[2] @玉川: *https://www.zhihu.com/people/30214fbfd41ee031069e948949e4eaab*
 
-白板笔: *https://www.zhihu.com/people/bai-ban-bi-68*
+[3] @陈天奇: *https://www.zhihu.com/people/1d09d935246523c51f69bd13d3c35cfe*
 
-[2]
+[4] 《构建Agent时代的机器学习编译基础层》: *https://zhuanlan.zhihu.com/p/2101651274798196721*
 
-@玉川: *https://www.zhihu.com/people/30214fbfd41ee031069e948949e4eaab*
+[5] 《构建机器学习系统的开放ABI和FFI标准》: *https://zhuanlan.zhihu.com/p/81570886474*
 
-[3]
+[6] TIRx: *https://github.com/apache/tvm-tirx*
 
-@陈天奇: *https://www.zhihu.com/people/1d09d935246523c51f69bd13d3c35cfe*
+[7] 《Rust Guide》: *https://tvm.apache.org/ffi/guides/rust_lang_guide.html#structural-walk-and-visit*
 
-[4]
+[8] 《Working with IR in Rust》: *https://tvm.apache.org/tirx/ir_guides/working_with_ir_in_rust.html#structural-walk*
 
-《构建Agent时代的机器学习编译基础层》: *https://zhuanlan.zhihu.com/p/2101651274798196721*
+[9] 《IR Overview》: *https://tvm.apache.org/tirx/ir_guides/overview.html*
 
-[5]
+[10] 支持复数运算的TIRx扩展: *https://github.com/apache/tvm-tirx/tree/main/examples/extension_guides/rust*
 
-《构建机器学习系统的开放ABI和FFI标准》: *https://zhuanlan.zhihu.com/p/81570886474*
+[11] 《TIRx Harness，一个面向Agentic GPU Programming的Open Compiler Harness》: *https://zhuanlan.zhihu.com/p/2088605062314643836*
 
-[6]
-
-TIRx: *https://github.com/apache/tvm-tirx*
-
-[7]
-
-《Rust Guide》: *https://tvm.apache.org/ffi/guides/rust_lang_guide.html#structural-walk-and-visit*
-
-[8]
-
-《Working with IR in Rust》: *https://tvm.apache.org/tirx/ir_guides/working_with_ir_in_rust.html#structural-walk*
-
-[9]
-
-《IR Overview》: *https://tvm.apache.org/tirx/ir_guides/overview.html*
-
-[10]
-
-支持复数运算的TIRx扩展: *https://github.com/apache/tvm-tirx/tree/main/examples/extension_guides/rust*
-
-[11]
-
-《TIRx Harness，一个面向Agentic GPU Programming的Open Compiler Harness》: *https://zhuanlan.zhihu.com/p/2088605062314643836*
-
-[12]
-
-《Compiler Analysis》: *https://tirxharness.mlc.ai/docs/components/tools.html*
+[12] 《Compiler Analysis》: *https://tirxharness.mlc.ai/docs/components/tools.html*
 
 ::: related-title
 **相关推荐**

@@ -118,6 +118,7 @@ export default function Article() {
           <div className="post-meta"><span>{post.category}</span>{post.original && <span className="original-badge">原创</span>}</div>
           <h1>{post.title}</h1>
           <div className="article-byline"><span className="mini-avatar">{authorMark}</span><span>{authorName}</span><span className="meta-dot">·</span><time>{formatDate(post.date)}</time><span className="meta-dot">·</span><span>约 {getReadingTime(content)} 分钟</span></div>
+          <p className="article-original-note">本文首发于 NeuralTalk 微信公众号，交流加群请在公众号后台回复“加群”。</p>
           <a className="article-original-source" href={post.sourceUrl} target="_blank" rel="noreferrer" aria-label={`微信原文：${post.title}`}>微信原文：<span className="original-source-link">查看原文</span><ArrowUpRight size={14} /></a>
         </header>
         <div id="nice" className="markdown-body"><ReactMarkdown

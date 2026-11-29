@@ -180,43 +180,26 @@ Issue 列表[9]目前只有两条，均为开放状态，**分别询问 Hopper G
 
 普通单卡用户暂时用不上它，**已有 GB300 或 B300 多卡环境的团队则可以按真实并发重新测试。评估时应同时看单用户生成速度、整卡吞吐、额外显存和未覆盖形状的回退频率。** 官方结果已经说明它最适合哪段负载，部署前还需要确认自己的流量是否也落在那一段。
 
-参考资料
+::: related-title
+**参考资料**
+:::
+[1] 开源项目 sgl-project/sgl-nvidia-mega: *https://github.com/sgl-project/sgl-nvidia-mega*
 
-[1]
+[2] 最早提交: *https://github.com/sgl-project/sgl-nvidia-mega/commit/df7622c7397579415ff842b3f1f8146c09a45596*
 
-开源项目 sgl-project/sgl-nvidia-mega: *https://github.com/sgl-project/sgl-nvidia-mega*
+[3] 首个 DeepSeek-V4.1 实现: *https://github.com/sgl-project/sgl-nvidia-mega/pull/1*
 
-[2]
+[4] SGLang Low-Latency Mode: Kernels and Runtime: *https://www.lmsys.org/blog/2026-10-18-sglang-low-latency-mode/*
 
-最早提交: *https://github.com/sgl-project/sgl-nvidia-mega/commit/df7622c7397579415ff842b3f1f8146c09a45596*
+[5] SGLang Low-Latency Mode: Kernels and Runtime: *https://www.lmsys.org/blog/2026-10-18-sglang-low-latency-mode/*
 
-[3]
+[6] SGLang Low-Latency Mode: Kernels and Runtime: *https://www.lmsys.org/blog/2026-10-18-sglang-low-latency-mode/*
 
-首个 DeepSeek-V4.1 实现: *https://github.com/sgl-project/sgl-nvidia-mega/pull/1*
+[7] SGLang Low-Latency Mode: Kernels and Runtime: *https://www.lmsys.org/blog/2026-10-18-sglang-low-latency-mode/*
 
-[4]
+[8] Pull Request 记录: *https://github.com/sgl-project/sgl-nvidia-mega/pulls*
 
-SGLang Low-Latency Mode: Kernels and Runtime: *https://www.lmsys.org/blog/2026-10-18-sglang-low-latency-mode/*
-
-[5]
-
-SGLang Low-Latency Mode: Kernels and Runtime: *https://www.lmsys.org/blog/2026-10-18-sglang-low-latency-mode/*
-
-[6]
-
-SGLang Low-Latency Mode: Kernels and Runtime: *https://www.lmsys.org/blog/2026-10-18-sglang-low-latency-mode/*
-
-[7]
-
-SGLang Low-Latency Mode: Kernels and Runtime: *https://www.lmsys.org/blog/2026-10-18-sglang-low-latency-mode/*
-
-[8]
-
-Pull Request 记录: *https://github.com/sgl-project/sgl-nvidia-mega/pulls*
-
-[9]
-
-Issue 列表: *https://github.com/sgl-project/sgl-nvidia-mega/issues*
+[9] Issue 列表: *https://github.com/sgl-project/sgl-nvidia-mega/issues*
 
 ::: related-title
 **相关推荐**

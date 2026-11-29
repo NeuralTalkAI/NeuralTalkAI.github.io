@@ -591,55 +591,32 @@ Parason 用上下文无关文法把顺序推理轨迹改写成结构化并行轨
 
 他也补充，渐进式目标在算子优化这种有明确周期数的任务里非常好设，但换成复杂系统开发就不一定容易划出清晰的量化台阶。到了那种规模，就需要先让强模型把大目标拆成很多子任务分头执行——这就回到了 Humanize-Prover 的思路：一边拆解子目标（AND），一边做投机执行（OR，同时尝试直接解大目标和继续往下拆小目标），双管齐下推进。
 
-参考资料
+::: related-title
+**参考资料**
+:::
+[1] Anthropic's Original Performance Take-Home: *https://github.com/anthropics/original_performance_takehome*
 
-[1]
+[2] vliw-challenge.fly.dev: *https://vliw-challenge.fly.dev*
 
-Anthropic's Original Performance Take-Home: *https://github.com/anthropics/original_performance_takehome*
+[3] Humanize: Judgement Engineering for Agentic Coding: *https://arxiv.org/abs/2610.08900*
 
-[2]
+[4] Humanize: Judgement Engineering for Agentic Coding: *https://arxiv.org/abs/2610.08900*
 
-vliw-challenge.fly.dev: *https://vliw-challenge.fly.dev*
+[5] github.com/humanfia/humanize: *https://github.com/humanfia/humanize*
 
-[3]
+[6] github.com/humanfia/flowverse: *https://github.com/humanfia/flowverse*
 
-Humanize: Judgement Engineering for Agentic Coding: *https://arxiv.org/abs/2610.08900*
+[7] Humanize Olympiad Agents（HOA）: *https://arxiv.org/abs/2610.13632*
 
-[4]
+[8] A Lean Formalization of the Hamilton–Perelman Proof: *https://arxiv.org/abs/2610.13897*
 
-Humanize: Judgement Engineering for Agentic Coding: *https://arxiv.org/abs/2610.08900*
+[9] Humanize MLE Agents: Multi-Agent Session Alternation Beyond Single-Agent Limits: *https://arxiv.org/abs/2610.13494*
 
-[5]
+[10] Parason: Revealing Subtask and Trial Parallelism in LLM Reasoning: *https://arxiv.org/abs/2608.24658*
 
-github.com/humanfia/humanize: *https://github.com/humanfia/humanize*
+[11] github.com/humanfia/humanize: *https://github.com/humanfia/humanize*
 
-[6]
-
-github.com/humanfia/flowverse: *https://github.com/humanfia/flowverse*
-
-[7]
-
-Humanize Olympiad Agents（HOA）: *https://arxiv.org/abs/2610.13632*
-
-[8]
-
-A Lean Formalization of the Hamilton–Perelman Proof: *https://arxiv.org/abs/2610.13897*
-
-[9]
-
-Humanize MLE Agents: Multi-Agent Session Alternation Beyond Single-Agent Limits: *https://arxiv.org/abs/2610.13494*
-
-[10]
-
-Parason: Revealing Subtask and Trial Parallelism in LLM Reasoning: *https://arxiv.org/abs/2608.24658*
-
-[11]
-
-github.com/humanfia/humanize: *https://github.com/humanfia/humanize*
-
-[12]
-
-github.com/humanfia/flowverse: *https://github.com/humanfia/flowverse*
+[12] github.com/humanfia/flowverse: *https://github.com/humanfia/flowverse*
 
 ::: related-title
 **相关推荐**

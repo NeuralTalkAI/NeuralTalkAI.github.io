@@ -444,31 +444,20 @@ Jeff Dean 先表达理解：世界变化很快，要为一个快速变化的未�
 
 Jeff Dean 道谢，现场响起掌声。一场关于技术循环、自我改进、数学之美与人类位置的四十八分钟，就此落幕。
 
-参考资料
+::: related-title
+**参考资料**
+:::
+[1] Confronting Our AI Future: Hope, Fear, and the Choices Ahead: *https://hai.stanford.edu/events/confronting-our-ai-future-hope-fear-and-the-choices-ahead*
 
-[1]
+[2] Discovery Loop — Continuous Exploration: *https://www.discoveryloop.com/*
 
-Confronting Our AI Future: Hope, Fear, and the Choices Ahead: *https://hai.stanford.edu/events/confronting-our-ai-future-hope-fear-and-the-choices-ahead*
+[3] On the Navier–Stokes Millennium Prize Problem: *https://openai.com/index/navier-stokes/*
 
-[2]
+[4] Attention Is All You Need: *https://arxiv.org/abs/1706.03762*
 
-Discovery Loop — Continuous Exploration: *https://www.discoveryloop.com/*
+[5] Distilling the Knowledge in a Neural Network: *https://arxiv.org/abs/1503.02531*
 
-[3]
-
-On the Navier–Stokes Millennium Prize Problem: *https://openai.com/index/navier-stokes/*
-
-[4]
-
-Attention Is All You Need: *https://arxiv.org/abs/1706.03762*
-
-[5]
-
-Distilling the Knowledge in a Neural Network: *https://arxiv.org/abs/1503.02531*
-
-[6]
-
-Shaping AI's Impact on Billions of People: *https://shapingai.com/*
+[6] Shaping AI's Impact on Billions of People: *https://shapingai.com/*
 
 ::: related-title
 **相关推荐**

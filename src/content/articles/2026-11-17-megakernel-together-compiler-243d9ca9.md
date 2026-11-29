@@ -486,31 +486,20 @@ Together Compiler 因而不依赖某个固定的“最佳 Kernel”，它持续�
 
 最后，如果你的组织想试用 Together Compiler，可以联系我们申请早期访问[5]！研究团队也正在招聘，欢迎查看我们的招聘页面[6]！
 
-参考资料
+::: related-title
+**参考资料**
+:::
+[1] 《Look Ma, No Bubbles! Designing a Low-Latency Megakernel for Llama-1B》: *https://hazyresearch.stanford.edu/blog/2025-05-27-no-bubbles*
 
-[1]
+[2] 《What is the phase ordering problem and can equality saturation help?》: *https://uwplse.org/2025/04/14/Phase-ordering.html*
 
-《Look Ma, No Bubbles! Designing a Low-Latency Megakernel for Llama-1B》: *https://hazyresearch.stanford.edu/blog/2025-05-27-no-bubbles*
+[3] 点击查看原视频: *https://together-website.b-cdn.net/video/tkcc-demo-research-log.mp4*
 
-[2]
+[4] 前一篇《Together Compiler: Continual Compilation for AI inference》: *https://www.together.ai/blog/together-compiler-continual-compilation-for-ai-inference*
 
-《What is the phase ordering problem and can equality saturation help?》: *https://uwplse.org/2025/04/14/Phase-ordering.html*
+[5] 联系我们申请早期访问: *https://www.together.ai/contact-sales*
 
-[3]
-
-点击查看原视频: *https://together-website.b-cdn.net/video/tkcc-demo-research-log.mp4*
-
-[4]
-
-前一篇《Together Compiler: Continual Compilation for AI inference》: *https://www.together.ai/blog/together-compiler-continual-compilation-for-ai-inference*
-
-[5]
-
-联系我们申请早期访问: *https://www.together.ai/contact-sales*
-
-[6]
-
-招聘页面: *https://www.together.ai/careers*
+[6] 招聘页面: *https://www.together.ai/careers*
 
 ::: related-title
 **相关推荐**

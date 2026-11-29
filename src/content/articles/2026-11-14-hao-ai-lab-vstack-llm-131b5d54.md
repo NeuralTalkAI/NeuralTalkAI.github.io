@@ -243,259 +243,134 @@ RDMA 传输完成后，Decode 节点可能直接把收到的 KV 页插入全局�
 :mdnice-bold-italic[后续工作将覆盖 SGLang HiCache[63]、多页前缀树和底层 GPU Kernel。 HiCache 已把缓存扩展到 GPU、CPU 与外部存储，验证范围也会随之从单次 RDMA 传输延伸到跨层预取、淘汰和共享。] 整体来看，这套工作把验证流程、可运行原型和上游修复连成了一条可复现的路径。
 :::
 
-参考资料
+::: related-title
+**参考资料**
+:::
+[1] 后半程: *https://ysymyth.github.io/The-Second-Half/*
 
-[1]
+[2] pstack: *https://github.com/cursor/plugins/tree/main/pstack*
 
-后半程: *https://ysymyth.github.io/The-Second-Half/*
+[3] 相关讨论: *https://x.com/poteto/status/2117437607940681849*
 
-[2]
+[4] vstack: *https://github.com/hao-ai-lab/vstack*
 
-pstack: *https://github.com/cursor/plugins/tree/main/pstack*
+[5] veriserve: *https://github.com/hao-ai-lab/veriserve*
 
-[3]
+[6] TLAPS: *https://proofs.tlapl.us/*
 
-相关讨论: *https://x.com/poteto/status/2117437607940681849*
+[7] Yuxuan Zhang: *https://yuxuandexter.github.io/*
 
-[4]
+[8] Minshen Zhang: *https://alexzms.github.io/*
 
-vstack: *https://github.com/hao-ai-lab/vstack*
+[9] Junda Su: *https://davids048.github.io/*
 
-[5]
+[10] Yi Sun: *https://www.linkedin.com/in/yi-sun-mlsys*
 
-veriserve: *https://github.com/hao-ai-lab/veriserve*
+[11] Junda Chen: *https://github.com/GindaChen*
 
-[6]
+[12] Hao Zhang: *https://haozhang.ai*
 
-TLAPS: *https://proofs.tlapl.us/*
+[13] vLLM: *https://github.com/vllm-project/vllm*
 
-[7]
+[14] SGLang: *https://github.com/sgl-project/sglang*
 
-Yuxuan Zhang: *https://yuxuandexter.github.io/*
+[15] 分页 KV 内存: *https://arxiv.org/abs/2309.06180*
 
-[8]
+[16] 共享前缀缓存: *https://proceedings.neurips.cc/paper_files/paper/2024/hash/724be4472168f31ba1c9ac630f15dec8-Abstract-Conference.html*
 
-Minshen Zhang: *https://alexzms.github.io/*
+[17] Prefill-Decode 分离架构下的 RDMA 传输: *https://www.usenix.org/conference/osdi24/presentation/zhong-yinmin*
 
-[9]
+[18] GPUDirect RDMA: *https://docs.nvidia.com/cuda/gpudirect-rdma/*
 
-Junda Su: *https://davids048.github.io/*
+[19] LMSYS: *https://www.lmsys.org/blog/2026-10-26-cf-security/*
 
-[10]
+[20] Cloudflare: *https://blog.cloudflare.com/kv-cache-exposure-remediation/*
 
-Yi Sun: *https://www.linkedin.com/in/yi-sun-mlsys*
+[21] Z3: *https://github.com/Z3Prover/z3*
 
-[11]
+[22] TLAPS: *https://proofs.tlapl.us/*
 
-Junda Chen: *https://github.com/GindaChen*
+[23] vLLM: *https://github.com/vllm-project/vllm*
 
-[12]
+[24] SGLang: *https://github.com/sgl-project/sglang*
 
-Hao Zhang: *https://haozhang.ai*
+[25] vstack: *https://github.com/hao-ai-lab/vstack*
 
-[13]
+[26] TLC: *https://docs.tlapl.us/using:tlc:start*
 
-vLLM: *https://github.com/vllm-project/vllm*
+[27] Apalache: *https://apalache-mc.org/*
 
-[14]
+[28] Z3: *https://github.com/Z3Prover/z3*
 
-SGLang: *https://github.com/sgl-project/sglang*
+[29] TLAPS: *https://proofs.tlapl.us/*
 
-[15]
+[30] SGLang: *https://github.com/sgl-project/sglang*
 
-分页 KV 内存: *https://arxiv.org/abs/2309.06180*
+[31] vLLM: *https://github.com/vllm-project/vllm*
 
-[16]
+[32] #48883: *https://github.com/sgl-project/sglang/pull/48883*
 
-共享前缀缓存: *https://proceedings.neurips.cc/paper_files/paper/2024/hash/724be4472168f31ba1c9ac630f15dec8-Abstract-Conference.html*
+[33] #48889: *https://github.com/sgl-project/sglang/pull/48889*
 
-[17]
+[34] #48960: *https://github.com/sgl-project/sglang/pull/48960*
 
-Prefill-Decode 分离架构下的 RDMA 传输: *https://www.usenix.org/conference/osdi24/presentation/zhong-yinmin*
+[35] #48979: *https://github.com/sgl-project/sglang/pull/48979*
 
-[18]
+[36] #48982: *https://github.com/sgl-project/sglang/pull/48982*
 
-GPUDirect RDMA: *https://docs.nvidia.com/cuda/gpudirect-rdma/*
+[37] @vadiklyutiy: *https://github.com/vadiklyutiy*
 
-[19]
+[38] #62065: *https://github.com/vllm-project/vllm/pull/62065*
 
-LMSYS: *https://www.lmsys.org/blog/2026-10-26-cf-security/*
+[39] #66443: *https://github.com/vllm-project/vllm/pull/66443*
 
-[20]
+[40] TLAPS: *https://proofs.tlapl.us/*
 
-Cloudflare: *https://blog.cloudflare.com/kv-cache-exposure-remediation/*
+[41] Z3: *https://github.com/Z3Prover/z3*
 
-[21]
+[42] mini-sglang: *https://github.com/sgl-project/mini-sglang*
 
-Z3: *https://github.com/Z3Prover/z3*
+[43] Mooncake: *https://github.com/kvcache-ai/Mooncake*
 
-[22]
+[44] veriserve: *https://github.com/hao-ai-lab/veriserve*
 
-TLAPS: *https://proofs.tlapl.us/*
+[45] TLAPS: *https://proofs.tlapl.us/*
 
-[23]
+[46] Z3: *https://github.com/Z3Prover/z3*
 
-vLLM: *https://github.com/vllm-project/vllm*
+[47] TLC: *https://docs.tlapl.us/using:tlc:start*
 
-[24]
+[48] TLAPS: *https://proofs.tlapl.us/*
 
-SGLang: *https://github.com/sgl-project/sglang*
+[49] Z3: *https://github.com/Z3Prover/z3*
 
-[25]
+[50] Alibaba qwen-bailian: *https://github.com/alibaba-edu/qwen-bailian-usagetraces-anon*
 
-vstack: *https://github.com/hao-ai-lab/vstack*
+[51] vstack: *https://github.com/hao-ai-lab/vstack*
 
-[26]
+[52] veriserve: *https://github.com/hao-ai-lab/veriserve*
 
-TLC: *https://docs.tlapl.us/using:tlc:start*
+[53] mini-sglang: *https://github.com/sgl-project/mini-sglang*
 
-[27]
+[54] Mooncake: *https://github.com/kvcache-ai/Mooncake*
 
-Apalache: *https://apalache-mc.org/*
+[55] #48883: *https://github.com/sgl-project/sglang/pull/48883*
 
-[28]
+[56] #48889: *https://github.com/sgl-project/sglang/pull/48889*
 
-Z3: *https://github.com/Z3Prover/z3*
+[57] #48960: *https://github.com/sgl-project/sglang/pull/48960*
 
-[29]
+[58] #48979: *https://github.com/sgl-project/sglang/pull/48979*
 
-TLAPS: *https://proofs.tlapl.us/*
+[59] #48982: *https://github.com/sgl-project/sglang/pull/48982*
 
-[30]
+[60] #66443: *https://github.com/vllm-project/vllm/pull/66443*
 
-SGLang: *https://github.com/sgl-project/sglang*
+[61] TLAPS: *https://proofs.tlapl.us/*
 
-[31]
+[62] Z3: *https://github.com/Z3Prover/z3*
 
-vLLM: *https://github.com/vllm-project/vllm*
-
-[32]
-
-#48883: *https://github.com/sgl-project/sglang/pull/48883*
-
-[33]
-
-#48889: *https://github.com/sgl-project/sglang/pull/48889*
-
-[34]
-
-#48960: *https://github.com/sgl-project/sglang/pull/48960*
-
-[35]
-
-#48979: *https://github.com/sgl-project/sglang/pull/48979*
-
-[36]
-
-#48982: *https://github.com/sgl-project/sglang/pull/48982*
-
-[37]
-
-@vadiklyutiy: *https://github.com/vadiklyutiy*
-
-[38]
-
-#62065: *https://github.com/vllm-project/vllm/pull/62065*
-
-[39]
-
-#66443: *https://github.com/vllm-project/vllm/pull/66443*
-
-[40]
-
-TLAPS: *https://proofs.tlapl.us/*
-
-[41]
-
-Z3: *https://github.com/Z3Prover/z3*
-
-[42]
-
-mini-sglang: *https://github.com/sgl-project/mini-sglang*
-
-[43]
-
-Mooncake: *https://github.com/kvcache-ai/Mooncake*
-
-[44]
-
-veriserve: *https://github.com/hao-ai-lab/veriserve*
-
-[45]
-
-TLAPS: *https://proofs.tlapl.us/*
-
-[46]
-
-Z3: *https://github.com/Z3Prover/z3*
-
-[47]
-
-TLC: *https://docs.tlapl.us/using:tlc:start*
-
-[48]
-
-TLAPS: *https://proofs.tlapl.us/*
-
-[49]
-
-Z3: *https://github.com/Z3Prover/z3*
-
-[50]
-
-Alibaba qwen-bailian: *https://github.com/alibaba-edu/qwen-bailian-usagetraces-anon*
-
-[51]
-
-vstack: *https://github.com/hao-ai-lab/vstack*
-
-[52]
-
-veriserve: *https://github.com/hao-ai-lab/veriserve*
-
-[53]
-
-mini-sglang: *https://github.com/sgl-project/mini-sglang*
-
-[54]
-
-Mooncake: *https://github.com/kvcache-ai/Mooncake*
-
-[55]
-
-#48883: *https://github.com/sgl-project/sglang/pull/48883*
-
-[56]
-
-#48889: *https://github.com/sgl-project/sglang/pull/48889*
-
-[57]
-
-#48960: *https://github.com/sgl-project/sglang/pull/48960*
-
-[58]
-
-#48979: *https://github.com/sgl-project/sglang/pull/48979*
-
-[59]
-
-#48982: *https://github.com/sgl-project/sglang/pull/48982*
-
-[60]
-
-#66443: *https://github.com/vllm-project/vllm/pull/66443*
-
-[61]
-
-TLAPS: *https://proofs.tlapl.us/*
-
-[62]
-
-Z3: *https://github.com/Z3Prover/z3*
-
-[63]
-
-SGLang HiCache: *https://www.lmsys.org/blog/2025-09-10-sglang-hicache/*
+[63] SGLang HiCache: *https://www.lmsys.org/blog/2025-09-10-sglang-hicache/*
 
 ::: related-title
 **相关推荐**

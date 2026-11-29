@@ -276,23 +276,16 @@ $$
 
 招聘方建议申请者拥有数学博士学位，但并不强制，:mdnice-bold-italic[真正看重的是已经证明和构建过什么。候选人需要判断何时值得做完整证明、何时采用成本更低的保证，并理解 SMT、交互式证明和自定义判定过程各自的适用场景。加分项包括 Lean 或 Rocq 实践经验，以及 Mathlib、Flocq、seL4 等项目贡献。] 该岗位主要在旧金山办公室工作，全职基本工资范围为 22.5 万至 31.5 万美元，另含股权和福利。
 
-参考资料
+::: related-title
+**参考资料**
+:::
+[1] WarpSim: *https://sf-tensor.com/news/warpsim*
 
-[1]
+[2] 《逐位逆向工程 B200 的 Tensor Core》（Reverse-Engineering the B200's Tensor Core, One Bit at a Time）: *https://sf-tensor.com/engineering/bitwise-tcgen05*
 
-WarpSim: *https://sf-tensor.com/news/warpsim*
+[3] 《招聘职位》（Careers | SF Tensor）: *https://sf-tensor.com/careers*
 
-[2]
-
-《逐位逆向工程 B200 的 Tensor Core》（Reverse-Engineering the B200's Tensor Core, One Bit at a Time）: *https://sf-tensor.com/engineering/bitwise-tcgen05*
-
-[3]
-
-《招聘职位》（Careers | SF Tensor）: *https://sf-tensor.com/careers*
-
-[4]
-
-《数学研究人员》（Member of Mathematical Staff）: *https://sf-tensor.com/careers/member-of-mathematical-staff--17dc250e4e*
+[4] 《数学研究人员》（Member of Mathematical Staff）: *https://sf-tensor.com/careers/member-of-mathematical-staff--17dc250e4e*
 
 ::: related-title
 **相关推荐**

@@ -218,59 +218,34 @@ vLLM 配套 PR 增加了等 KV 池对照。四个后端都固定为 24 GiB KV �
 这组工作也把融合 kernel 的工程量展示得很清楚：:mdnice-highlight[矩阵乘只是其中一部分，跨 rank 配置一致性、流水线槽位释放、异步代理 fence、权重零填充、缩放舍入和测试容差都直接影响最终可用性]。对仍使用 H200 的 MoE 服务而言，Mega MoE 已经覆盖两种重要权重格式，并给出了从单请求到高并发的完整测量结果。
 :::
 
-参考资料
+::: related-title
+**参考资料**
+:::
+[1] simon-veitner-redhat: *https://github.com/simon-veitner-redhat*
 
-[1]
+[2] DeepGEMM #44: *https://github.com/vllm-project/DeepGEMM/pull/44*
 
-simon-veitner-redhat: *https://github.com/simon-veitner-redhat*
+[3] DeepGEMM #57: *https://github.com/vllm-project/DeepGEMM/pull/57*
 
-[2]
+[4] vLLM #64061: *https://github.com/vllm-project/vllm/pull/64061*
 
-DeepGEMM #44: *https://github.com/vllm-project/DeepGEMM/pull/44*
+[5] vLLM #66812: *https://github.com/vllm-project/vllm/pull/66812*
 
-[3]
+[6] `vllm/model_executor/layers/fused_moe/deep_gemm_mega_moe.py`: *https://github.com/vllm-project/vllm/blob/main/vllm/model_executor/layers/fused_moe/deep_gemm_mega_moe.py*
 
-DeepGEMM #57: *https://github.com/vllm-project/DeepGEMM/pull/57*
+[7] `vllm/model_executor/layers/quantization/utils/mxfp4_utils.py`: *https://github.com/vllm-project/vllm/blob/main/vllm/model_executor/layers/quantization/utils/mxfp4_utils.py*
 
-[4]
+[8] `vllm/model_executor/layers/quantization/utils/fp8_utils.py`: *https://github.com/vllm-project/vllm/blob/main/vllm/model_executor/layers/quantization/utils/fp8_utils.py*
 
-vLLM #64061: *https://github.com/vllm-project/vllm/pull/64061*
+[9] `deep_gemm/include/deep_gemm/impls/sm90_fp4_fp8_mega_moe.cuh`: *https://github.com/vllm-project/DeepGEMM/blob/main/deep_gemm/include/deep_gemm/impls/sm90_fp4_fp8_mega_moe.cuh*
 
-[5]
+[10] `deep_gemm/include/deep_gemm/scheduler.cuh`: *https://github.com/vllm-project/DeepGEMM/blob/main/deep_gemm/include/deep_gemm/scheduler.cuh*
 
-vLLM #66812: *https://github.com/vllm-project/vllm/pull/66812*
+[11] `deep_gemm/mega_moe.cu`: *https://github.com/vllm-project/DeepGEMM/blob/main/deep_gemm/mega_moe.cu*
 
-[6]
+[12] E, N/128, K/128]`。预处理函数只做三项布局工作：交错 L1 的 gate/up 块行、转换成 MN-major、补齐到 TMA 对齐要求。权重值与缩放值本身不变。对应预处理函数位于 [`deep_gemm/utils/fp4_transform.py`: *https://github.com/vllm-project/DeepGEMM/blob/main/deep_gemm/utils/fp4_transform.py*
 
-`vllm/model_executor/layers/fused_moe/deep_gemm_mega_moe.py`: *https://github.com/vllm-project/vllm/blob/main/vllm/model_executor/layers/fused_moe/deep_gemm_mega_moe.py*
-
-[7]
-
-`vllm/model_executor/layers/quantization/utils/mxfp4_utils.py`: *https://github.com/vllm-project/vllm/blob/main/vllm/model_executor/layers/quantization/utils/mxfp4_utils.py*
-
-[8]
-
-`vllm/model_executor/layers/quantization/utils/fp8_utils.py`: *https://github.com/vllm-project/vllm/blob/main/vllm/model_executor/layers/quantization/utils/fp8_utils.py*
-
-[9]
-
-`deep_gemm/include/deep_gemm/impls/sm90_fp4_fp8_mega_moe.cuh`: *https://github.com/vllm-project/DeepGEMM/blob/main/deep_gemm/include/deep_gemm/impls/sm90_fp4_fp8_mega_moe.cuh*
-
-[10]
-
-`deep_gemm/include/deep_gemm/scheduler.cuh`: *https://github.com/vllm-project/DeepGEMM/blob/main/deep_gemm/include/deep_gemm/scheduler.cuh*
-
-[11]
-
-`deep_gemm/mega_moe.cu`: *https://github.com/vllm-project/DeepGEMM/blob/main/deep_gemm/mega_moe.cu*
-
-[12]
-
-E, N/128, K/128]`。预处理函数只做三项布局工作：交错 L1 的 gate/up 块行、转换成 MN-major、补齐到 TMA 对齐要求。权重值与缩放值本身不变。对应预处理函数位于 [`deep_gemm/utils/fp4_transform.py`: *https://github.com/vllm-project/DeepGEMM/blob/main/deep_gemm/utils/fp4_transform.py*
-
-[13]
-
-`deep_gemm/mega_moe.py`: *https://github.com/vllm-project/DeepGEMM/blob/main/deep_gemm/mega_moe.py*
+[13] `deep_gemm/mega_moe.py`: *https://github.com/vllm-project/DeepGEMM/blob/main/deep_gemm/mega_moe.py*
 
 ::: related-title
 **相关推荐**

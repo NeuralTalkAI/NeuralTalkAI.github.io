@@ -377,75 +377,42 @@ Ziang Li 的实验进一步把 4/6 用于 RL 的权重和激活，并要求训�
 
 每次实验和训练运行都会带来新的经验✨，我们期待在今后的文章中继续分享😉。
 
-参考资料
+::: related-title
+**参考资料**
+:::
+[1] Recipes for Pre-training LLMs with MXFP8: *https://arxiv.org/abs/2506.08027*
 
-[1]
+[2] Scaling Laws for Neural Language Models: *https://arxiv.org/abs/2001.08361*
 
-Recipes for Pre-training LLMs with MXFP8: *https://arxiv.org/abs/2506.08027*
+[3] OCP Microscaling Formats (MX) Specification: *https://www.opencompute.org/documents/ocp-microscaling-formats-mx-v1-0-spec-final-pdf/*
 
-[2]
+[4] float.exposed: *https://float.exposed*
 
-Scaling Laws for Neural Language Models: *https://arxiv.org/abs/2001.08361*
+[5] Pretraining Large Language Models with NVFP4: *https://arxiv.org/abs/2509.25149*
 
-[3]
+[6] DeepSeek-V3 Technical Report: *https://arxiv.org/abs/2412.19437*
 
-OCP Microscaling Formats (MX) Specification: *https://www.opencompute.org/documents/ocp-microscaling-formats-mx-v1-0-spec-final-pdf/*
+[7] TetraJet-v2: Accurate NVFP4 Training for Large Language Models with Oscillation Suppression and Outlier Control: *https://arxiv.org/abs/2510.27527*
 
-[4]
+[8] Quartet II: Accurate LLM Pre-Training in NVFP4 by Improved Unbiased Gradient Estimation: *https://arxiv.org/abs/2601.22813*
 
-float.exposed: *https://float.exposed*
+[9] DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence: *https://arxiv.org/abs/2606.19348*
 
-[5]
+[10] INT v.s. FP: A Comprehensive Study of Fine-Grained Low-bit Quantization Formats: *https://arxiv.org/abs/2510.25602*
 
-Pretraining Large Language Models with NVFP4: *https://arxiv.org/abs/2509.25149*
+[11] Bridging the Gap Between Promise and Performance for Microscaling FP4 Quantization: *https://arxiv.org/abs/2509.23202*
 
-[6]
+[12] Fixed-point arithmetic: *https://en.wikipedia.org/wiki/Fixed-point_arithmetic*
 
-DeepSeek-V3 Technical Report: *https://arxiv.org/abs/2412.19437*
+[13] PTX ISA: *https://docs.nvidia.com/cuda/parallel-thread-execution/index.html*
 
-[7]
+[14] Four Over Six: More Accurate NVFP4 Quantization with Adaptive Block Scaling: *https://arxiv.org/abs/2512.02010*
 
-TetraJet-v2: Accurate NVFP4 Training for Large Language Models with Oscillation Suppression and Outlier Control: *https://arxiv.org/abs/2510.27527*
+[15] The 4-bitter Lesson: Balancing Stability and Performance in NVFP4 RL: *https://humansand.ai/blog/nvfp4-rl?v=3#four-over-six-for-rl-weights-and-activations*
 
-[8]
+[16] Composer 2 Technical Report: *https://arxiv.org/abs/2603.24477*
 
-Quartet II: Accurate LLM Pre-Training in NVFP4 by Improved Unbiased Gradient Estimation: *https://arxiv.org/abs/2601.22813*
-
-[9]
-
-DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence: *https://arxiv.org/abs/2606.19348*
-
-[10]
-
-INT v.s. FP: A Comprehensive Study of Fine-Grained Low-bit Quantization Formats: *https://arxiv.org/abs/2510.25602*
-
-[11]
-
-Bridging the Gap Between Promise and Performance for Microscaling FP4 Quantization: *https://arxiv.org/abs/2509.23202*
-
-[12]
-
-Fixed-point arithmetic: *https://en.wikipedia.org/wiki/Fixed-point_arithmetic*
-
-[13]
-
-PTX ISA: *https://docs.nvidia.com/cuda/parallel-thread-execution/index.html*
-
-[14]
-
-Four Over Six: More Accurate NVFP4 Quantization with Adaptive Block Scaling: *https://arxiv.org/abs/2512.02010*
-
-[15]
-
-The 4-bitter Lesson: Balancing Stability and Performance in NVFP4 RL: *https://humansand.ai/blog/nvfp4-rl?v=3#four-over-six-for-rl-weights-and-activations*
-
-[16]
-
-Composer 2 Technical Report: *https://arxiv.org/abs/2603.24477*
-
-[17]
-
-NVIDIA Ampere Architecture In-Depth: *https://developer.nvidia.com/blog/nvidia-ampere-architecture-in-depth/*
+[17] NVIDIA Ampere Architecture In-Depth: *https://developer.nvidia.com/blog/nvidia-ampere-architecture-in-depth/*
 
 ::: related-title
 **相关推荐**

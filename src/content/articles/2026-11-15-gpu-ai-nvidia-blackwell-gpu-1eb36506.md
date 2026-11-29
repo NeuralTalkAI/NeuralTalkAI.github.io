@@ -351,75 +351,42 @@ V4-Flash 的 377 个厂商差异值中，363 个匹配 NVIDIA、0 个匹配 AMD�
 
 **六款模型最强证据为 49—1385σ，远高于约 6 万亿次搜索的 8σ 偶然基准**。若初始化设备也承担训练，五次任务最佳估计合计约 1.2 万张 Blackwell GPU，Kimi K3 和 DeepSeek-V4-Pro 分别约 4500 张、3000 张，但 MFU、token 数和工期都会改变这一推算。报告确认的是初始化环境及接触相关硬件的证据；芯片位置、获取渠道、完整训练集群和出口合规性仍不清楚。
 
-参考资料
+::: related-title
+**参考资料**
+:::
+[1] Unemployment Labs: *https://unemploymentlabs.com/*
 
-[1]
+[2] 个人简介: *https://www.willdepue.net/about/*
 
-Unemployment Labs: *https://unemploymentlabs.com/*
+[3] NVIDIA Nemotron-3 Ultra Technical Report: *https://research.nvidia.com/labs/nemotron/files/NVIDIA-Nemotron-3-Ultra-Technical-Report.pdf*
 
-[2]
+[4] DeepSeek-V3 Technical Report: *https://arxiv.org/abs/2412.19437*
 
-个人简介: *https://www.willdepue.net/about/*
+[5] Kimi K2: Open Agentic Intelligence: *https://arxiv.org/abs/2507.20534*
 
-[3]
+[6] China’s ByteDance gets access to top Nvidia AI chips in Malaysia – report: *https://technode.global/2026/03/13/bytedance-to-deploy-nvidia-chips-in-malaysia-for-ai-research-wsj/*
 
-NVIDIA Nemotron-3 Ultra Technical Report: *https://research.nvidia.com/labs/nemotron/files/NVIDIA-Nemotron-3-Ultra-Technical-Report.pdf*
+[7] Mistral-Large-4-1T-A52B: *https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B*
 
-[4]
+[8] Frontier Pre-training at Microsoft AI: *https://microsoft.ai/news/frontier-pre-training-at-microsoft-ai/*
 
-DeepSeek-V3 Technical Report: *https://arxiv.org/abs/2412.19437*
+[9] DistributionTemplates.h: *https://github.com/pytorch/pytorch/blob/main/aten/src/ATen/native/cuda/DistributionTemplates.h*
 
-[5]
+[10] DeepInfer: *https://github.com/deepseek-ai/DeepInfer*
 
-Kimi K2: Open Agentic Intelligence: *https://arxiv.org/abs/2507.20534*
+[11] Singapore police probe Nvidia customer Megaspeed over alleged China export violations: *https://www.cnbc.com/2025/10/10/singapore-us-investigate-nvidia-client-megaspeed-export-controls-violation.html*
 
-[6]
+[12] Add more GPU architectures support by RayWang96 · Pull Request #112: *https://github.com/deepseek-ai/DeepGEMM/pull/112*
 
-China’s ByteDance gets access to top Nvidia AI chips in Malaysia – report: *https://technode.global/2026/03/13/bytedance-to-deploy-nvidia-chips-in-malaysia-for-ai-research-wsj/*
+[13] cuLA / BENCHMARK_GB300.md: *https://github.com/inclusionAI/cuLA/blob/main/BENCHMARK_GB300.md*
 
-[7]
+[14] DeepSeek Has Used Banned Nvidia Chips, The Information Says (2): *https://news.bgov.com/tech-and-telecom-law/deepseek-has-used-banned-nvidia-chips-the-information-says-2*
 
-Mistral-Large-4-1T-A52B: *https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B*
+[15] US Official Says Moonshot Accessed Banned Nvidia Chips (2): *https://news.bgov.com/artificial-intelligence/white-house-official-says-moonshot-accessed-banned-nvidia-chips*
 
-[8]
+[16] checkpoint-forensics: *https://github.com/macrogrants/checkpoint-forensics*
 
-Frontier Pre-training at Microsoft AI: *https://microsoft.ai/news/frontier-pre-training-at-microsoft-ai/*
-
-[9]
-
-DistributionTemplates.h: *https://github.com/pytorch/pytorch/blob/main/aten/src/ATen/native/cuda/DistributionTemplates.h*
-
-[10]
-
-DeepInfer: *https://github.com/deepseek-ai/DeepInfer*
-
-[11]
-
-Singapore police probe Nvidia customer Megaspeed over alleged China export violations: *https://www.cnbc.com/2025/10/10/singapore-us-investigate-nvidia-client-megaspeed-export-controls-violation.html*
-
-[12]
-
-Add more GPU architectures support by RayWang96 · Pull Request #112: *https://github.com/deepseek-ai/DeepGEMM/pull/112*
-
-[13]
-
-cuLA / BENCHMARK_GB300.md: *https://github.com/inclusionAI/cuLA/blob/main/BENCHMARK_GB300.md*
-
-[14]
-
-DeepSeek Has Used Banned Nvidia Chips, The Information Says (2): *https://news.bgov.com/tech-and-telecom-law/deepseek-has-used-banned-nvidia-chips-the-information-says-2*
-
-[15]
-
-US Official Says Moonshot Accessed Banned Nvidia Chips (2): *https://news.bgov.com/artificial-intelligence/white-house-official-says-moonshot-accessed-banned-nvidia-chips*
-
-[16]
-
-checkpoint-forensics: *https://github.com/macrogrants/checkpoint-forensics*
-
-[17]
-
-NVIDIA Nemotron-3 Ultra Technical Report: *https://research.nvidia.com/labs/nemotron/files/NVIDIA-Nemotron-3-Ultra-Technical-Report.pdf*
+[17] NVIDIA Nemotron-3 Ultra Technical Report: *https://research.nvidia.com/labs/nemotron/files/NVIDIA-Nemotron-3-Ultra-Technical-Report.pdf*
 
 ::: related-title
 **相关推荐**

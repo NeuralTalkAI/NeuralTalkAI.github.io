@@ -240,23 +240,16 @@ Grep agent 是一种更直接的搜索 Agent：它使用 grep 文本搜索工具
 研究品味仍然很难压缩成一个分数，但其中一些判断已经可以留下记录。:mdnice-bold-italic[ScholarCatalyst 让问题与关键论文之间的联系变得可测试，苏格拉底导师让下一问如何根据回答变化变得可观察。好问题提供探索起点，检索和识别不断修正它，研究品味也就在这一轮轮修正中逐渐变得清晰。]
 :::
 
-参考资料
+::: related-title
+**参考资料**
+:::
+[1] agent_skills: *https://github.com/janestreet/agent_skills*
 
-[1]
+[2] Research Intuition as a Retrieval Task: *https://ai.stanford.edu/blog/scholarcatalyst/*
 
-agent_skills: *https://github.com/janestreet/agent_skills*
+[3] socratic-tutor: *https://github.com/janestreet/agent_skills/tree/master/socratic-tutor*
 
-[2]
-
-Research Intuition as a Retrieval Task: *https://ai.stanford.edu/blog/scholarcatalyst/*
-
-[3]
-
-socratic-tutor: *https://github.com/janestreet/agent_skills/tree/master/socratic-tutor*
-
-[4]
-
-socratic-tutor: *https://github.com/janestreet/agent_skills/tree/master/socratic-tutor*
+[4] socratic-tutor: *https://github.com/janestreet/agent_skills/tree/master/socratic-tutor*
 
 ::: related-title
 **相关推荐**

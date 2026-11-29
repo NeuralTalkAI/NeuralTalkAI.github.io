@@ -154,39 +154,24 @@ DSH 会话随后修改代码并运行检查。审查阶段，领航员会检查 
 :mdnice-highlight[Matriarc 插件的思路很朴素：把“先想明白再动手”和“交付前换一双眼睛看看”写成工具必须经过的流程。它是否值得常驻，取决于任务规模、审查模型质量，以及用户愿不愿意用额外延迟和费用换取这次复核]。项目目前不接受 Pull Request，使用问题和改进想法可以提交到 dsh-matriarc Issues[8]。
 :::
 
-参考资料
+::: related-title
+**参考资料**
+:::
+[1] Humanize: *https://arxiv.org/html/2610.08900v2*
 
-[1]
+[2] dsh-humanize: *https://github.com/dsh-external/dsh-humanize*
 
-Humanize: *https://arxiv.org/html/2610.08900v2*
+[3] DeepSeek 写代码、Kimi 找问题并做最终确认: *https://juejin.cn/post/7668608790368288803*
 
-[2]
+[4] simveit/dsh-matriarc: *https://github.com/simveit/dsh-matriarc/blob/master/docs/assets/mascot.svg*
 
-dsh-humanize: *https://github.com/dsh-external/dsh-humanize*
+[5] 开源项目 simveit/dsh-matriarc: *https://github.com/simveit/dsh-matriarc*
 
-[3]
+[6] Matriarc 工作原理: *https://github.com/simveit/dsh-matriarc#工作原理*
 
-DeepSeek 写代码、Kimi 找问题并做最终确认: *https://juejin.cn/post/7668608790368288803*
+[7] Matriarc README: *https://github.com/simveit/dsh-matriarc#审查*
 
-[4]
-
-simveit/dsh-matriarc: *https://github.com/simveit/dsh-matriarc/blob/master/docs/assets/mascot.svg*
-
-[5]
-
-开源项目 simveit/dsh-matriarc: *https://github.com/simveit/dsh-matriarc*
-
-[6]
-
-Matriarc 工作原理: *https://github.com/simveit/dsh-matriarc#工作原理*
-
-[7]
-
-Matriarc README: *https://github.com/simveit/dsh-matriarc#审查*
-
-[8]
-
-dsh-matriarc Issues: *https://github.com/simveit/dsh-matriarc/issues*
+[8] dsh-matriarc Issues: *https://github.com/simveit/dsh-matriarc/issues*
 
 ::: related-title
 **相关推荐**

@@ -173,27 +173,18 @@ Agent Harness 是包裹在模型外面的运行框架，负责上下文、工具
 :mdnice-highlight[这门课提供的经验可以压缩成一句工作方法：保留轨迹，建立评测，拆出指标，每次只改一层，再回到完整任务上检查结果]。可以说，Agent 系统的许多改进，都可以从这套朴素而严格的流程里产生。
 :::
 
-参考资料
+::: related-title
+**参考资料**
+:::
+[1] Assignment 1 — Experience a coding agent：体验 Coding Agent: *https://cs2680.seas.harvard.edu/assignments/assignment1*
 
-[1]
+[2] Assignment 2 — Build an agent harness：搭建 Agent 运行框架: *https://cs2680.seas.harvard.edu/assignments/assignment2*
 
-Assignment 1 — Experience a coding agent：体验 Coding Agent: *https://cs2680.seas.harvard.edu/assignments/assignment1*
+[3] Assignment 3 — Harness competition：Agent 运行框架优化竞赛: *https://cs2680.seas.harvard.edu/assignments/assignment3*
 
-[2]
+[4] Assignment 4 — Mads-Serve: own the model：在单张 GPU 上部署并优化模型服务: *https://cs2680.seas.harvard.edu/assignments/assignment4*
 
-Assignment 2 — Build an agent harness：搭建 Agent 运行框架: *https://cs2680.seas.harvard.edu/assignments/assignment2*
-
-[3]
-
-Assignment 3 — Harness competition：Agent 运行框架优化竞赛: *https://cs2680.seas.harvard.edu/assignments/assignment3*
-
-[4]
-
-Assignment 4 — Mads-Serve: own the model：在单张 GPU 上部署并优化模型服务: *https://cs2680.seas.harvard.edu/assignments/assignment4*
-
-[5]
-
-Assignment 5 — Mads-Stack: optimize the full stack：优化完整 Agent 技术栈: *https://cs2680.seas.harvard.edu/assignments/assignment5*
+[5] Assignment 5 — Mads-Stack: optimize the full stack：优化完整 Agent 技术栈: *https://cs2680.seas.harvard.edu/assignments/assignment5*
 
 ::: related-title
 **相关推荐**

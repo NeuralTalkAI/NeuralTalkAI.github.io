@@ -177,19 +177,14 @@ AMD 还验证了我们模型生成的设计：在其即将推出的下一代旗�
 :mdnice-highlight[该模型将运行在 OpenAI 托管的基础设施上。Synopsys 表示，客户数据不会用于训练，并会提供加密、审计和权限控制。] 相关公告主要介绍合作方式与数据保护措施，没有提供可补充到本文中的技术评测图表。
 :::
 
-参考资料
+::: related-title
+**参考资料**
+:::
+[1] 《Jalapeño的首批结果展现业界领先的AI推理速度与效率》: *https://openai.com/index/jalapeno-first-results/*
 
-[1]
+[2] 《Jalapeño的首批结果展现业界领先的AI推理速度与效率》: *https://openai.com/index/jalapeno-first-results/*
 
-《Jalapeño的首批结果展现业界领先的AI推理速度与效率》: *https://openai.com/index/jalapeno-first-results/*
-
-[2]
-
-《Jalapeño的首批结果展现业界领先的AI推理速度与效率》: *https://openai.com/index/jalapeno-first-results/*
-
-[3]
-
-《OpenAI与Synopsys发布GPT-Synopsys：以前沿智能革新芯片设计》: *https://investor.synopsys.com/news/news-details/2026/OpenAI-and-Synopsys-Announce-GPT-Synopsys-Frontier-Intelligence-to-Revolutionize-Chip-Design/default.aspx*
+[3] 《OpenAI与Synopsys发布GPT-Synopsys：以前沿智能革新芯片设计》: *https://investor.synopsys.com/news/news-details/2026/OpenAI-and-Synopsys-Announce-GPT-Synopsys-Frontier-Intelligence-to-Revolutionize-Chip-Design/default.aspx*
 
 ::: related-title
 **相关推荐**
