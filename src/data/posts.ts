@@ -15,8 +15,9 @@ const monomoePost: Post = {
   content: monomoe,
 }
 
-/** Newest first: the monomoe sample (2026-11-09) predates the Excel snapshot, so it stays on top. */
+/** 按日期倒序排列（新文章在前），monomoe 样例也参与排序，不再置顶。 */
 export const posts: Post[] = [monomoePost, ...importedPosts]
+  .sort((a, b) => b.date.localeCompare(a.date) || b.slug.localeCompare(a.slug))
 
 const categoryCounts = new Map<string, number>()
 for (const post of posts) categoryCounts.set(post.category, (categoryCounts.get(post.category) ?? 0) + 1)
